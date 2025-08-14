@@ -1,0 +1,122 @@
+.navbar {
+  background-color: #1a237e;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 100;
+}
+
+.navbar-icon {
+  width: 60px;
+  height: 60px;
+  fill: white;
+  flex-shrink: 0;
+}
+
+.spacer {
+  flex-grow: 1;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.navbar-link:hover {
+  background-color: #3949ab;
+  color: #e8eaf6;
+}
+
+.navbar-link.active {
+  background-color: #283593;
+  color: #c5cae9;
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    flex-direction: column;
+    background-color: #1a237e;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+  }
+
+  .navbar-menu.active {
+    display: flex;
+  }
+
+  .navbar-item {
+    padding: 0.85rem 1.75rem;
+  }
+}
+.welcome-message {
+  background: linear-gradient(90deg, #2e7d32 0%, #1e3a8a 100%); /* green to royal blue gradient */
+  color: #e0e7ff; /* light blue/soft white text for contrast */
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  margin: 1.5rem auto;
+  box-shadow: 0 4px 12px rgba(30, 58, 138, 0.5); /* royal blue shadow */
+  text-align: center;
+  max-width: 640px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 0.05em;
+  user-select: none;
+}
+.buyer-profile {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 24px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.buyer-profile h2 {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: #004d40; /* A teal-ish dark color for the heading */
+  border-bottom: 2px solid #004d40;
+  padding-bottom: 0.5rem;
+}
+
+.buyer-profile div {
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.buyer-profile strong {
+  color: #00796b; /* Slightly lighter teal for labels */
+}
+
+.buyer-profile .address > div {
+  margin-left: 1rem;
+  font-style: italic;
+  color: #555;
+}
+
+.buyer-profile .address div:not(:last-child) {
+  margin-bottom: 0.3rem;
+}
